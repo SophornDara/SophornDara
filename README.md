@@ -1,59 +1,92 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FFF8E7,100:C9EDFD&text=Sophorndarax&fontSize=60&fontColor=5C4B3B&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Creator%20%7C%20Designer&descAlignY=58&descSize=18&descColor=5C4B3B" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:FFF8E7,50:E4F4FC,100:C9EDFD&text=Sophorndarax&fontSize=64&fontColor=5C4B3B&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20Creator%20%E2%80%A2%20Designer&descAlignY=56&descSize=18&descColor=5B9BD5" width="100%"/>
 
-<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=5B9BD5&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Sophorndarax;Web+Developer+%7C+Creative+Coder;Always+learning%2C+always+building" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=5B9BD5&center=true&vCenter=true&width=550&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Sophorndarax;Web+Developer+%7C+Creative+Coder;Always+learning%2C+always+building" alt="Typing SVG" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/status-building_cool_stuff-C9EDFD?style=for-the-badge&labelColor=FFF8E7&color=C9EDFD">
-<img src="https://img.shields.io/badge/focus-full--stack_web-C9EDFD?style=for-the-badge&labelColor=FFF8E7&color=C9EDFD">
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
-
-## Tech Stack
-
-<div align="center">
-
-**Languages & Frameworks**
-
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-<img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white">
-<img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white">
-
-**Backend & Database**
-
-<img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white">
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-
-**Creative Tools**
-
-<img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white">
-<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobe-lightroom&logoColor=white">
-<img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white">
-<img src="https://img.shields.io/badge/FL%20Studio-F28C28?style=for-the-badge&logo=fl-studio&logoColor=white">
-
-**Other**
-
-<img src="https://img.shields.io/badge/Valorant-FF4655?style=for-the-badge&logo=valorant&logoColor=white">
+<p>
+  <img src="https://img.shields.io/badge/status-building_cool_stuff-5B9BD5?style=flat-square&labelColor=5C4B3B" alt="status"/>
+  <img src="https://img.shields.io/badge/focus-full--stack_web-5B9BD5?style=flat-square&labelColor=5C4B3B" alt="focus"/>
+  <img src="https://komarev.com/ghpvc/?username=SophornDara&label=profile%20views&color=5B9BD5&style=flat-square&labelColor=5C4B3B" alt="profile views"/>
+</p>
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
+
+<h2 align="center">About Me</h2>
+
+<table align="center">
+  <tr>
+    <td>
+
+- Building **full-stack web** projects with Node.js & Express
+- Designing interfaces in **Figma**
+- Editing photos & videos with **Lightroom** and **CapCut**
+- Producing music in **FL Studio**
+- Off the keyboard? Probably playing **Valorant**
+
+  </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
 
+<h2 align="center">Tech Stack</h2>
+
+<table align="center">
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Creative</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobe-lightroom&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FL_Studio-F28C28?style=for-the-badge&logo=fl-studio&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Fun</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Valorant-FF4655?style=for-the-badge&logo=valorant&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
+
+<h2 align="center">GitHub Stats</h2>
+
 <div align="center">
 
-## Contribution
+<img src="https://github-readme-stats.vercel.app/api?username=SophornDara&show_icons=true&hide_border=true&bg_color=FFF8E7&title_color=5B9BD5&text_color=5C4B3B&icon_color=5B9BD5&border_radius=12" height="170" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophornDara&layout=compact&hide_border=true&bg_color=FFF8E7&title_color=5B9BD5&text_color=5C4B3B&border_radius=12" height="170" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=SophornDara&hide_border=true&border_radius=12&background=FFF8E7&ring=5B9BD5&fire=5B9BD5&currStreakNum=5C4B3B&sideNums=5C4B3B&currStreakLabel=5B9BD5&sideLabels=5C4B3B&dates=5C4B3B" height="170" alt="GitHub streak"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
+
+<h2 align="center">Contribution</h2>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SophornDara/SophornDara/output/github-contribution-grid-snake-dark.svg">
@@ -63,30 +96,45 @@
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
+
+<h2 align="center">Check Out My Products</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3><a href="https://pdf-combine-lake.vercel.app/">PDF Combine</a></h3>
+      <sub>Merge PDFs, documents and images into a single file — drop them in, drag to reorder, done entirely in the browser.</sub>
+      <br/><br/>
+      <a href="https://pdf-combine-lake.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-5B9BD5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=5C4B3B" alt="PDF Combine live demo"/></a>
+    </td>
+    <td align="center" width="33%">
+      <h3><a href="https://khocr.vercel.app/">Khmer OCR</a></h3>
+      <sub>Khmer &amp; English text extraction that runs locally in your browser — no server uploads, your files never leave the device.</sub>
+      <br/><br/>
+      <a href="https://khocr.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-5B9BD5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=5C4B3B" alt="Khmer OCR live demo"/></a>
+    </td>
+    <td align="center" width="33%">
+      <h3><a href="https://earnest-treacle-a304b5.netlify.app/">MD Convert</a></h3>
+      <sub>Turn documents into clean Markdown — paste or upload a file and get copy-ready output.</sub>
+      <br/><br/>
+      <a href="https://earnest-treacle-a304b5.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-5B9BD5?style=for-the-badge&logo=netlify&logoColor=white&labelColor=5C4B3B" alt="MD Convert live demo"/></a>
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
 
-<div align="center">
-
-## GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophornDara&layout=compact&theme=graywhite&hide_border=true&bg_color=FFF8E7&title_color=5B9BD5&text_color=5C4B3B" height="165"/>
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
+<h2 align="center">Connect With Me</h2>
 
 <div align="center">
 
-## VIEWS++
-[![](https://visitcount.itsvg.in/api?id=SophornDara&icon=0&color=0)](https://visitcount.itsvg.in)
-![](https://komarev.com/ghpvc/?username=SophornDara&color=C9EDFD&style=for-the-badge)
+<a href="https://github.com/SophornDara"><img src="https://img.shields.io/badge/GitHub-SophornDara-5C4B3B?style=for-the-badge&logo=github&logoColor=white&labelColor=5B9BD5"/></a>
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:C9EDFD,100:FFF8E7&section=footer" width="100%"/>
+<i>Thanks for stopping by — have a great day!</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:C9EDFD,50:E4F4FC,100:FFF8E7&section=footer" width="100%"/>
 
 </div>
