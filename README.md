@@ -36,35 +36,55 @@
 
 <table align="center">
   <tr>
-    <td align="right"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/logos/html-5.svg" width="42" height="42" alt="HTML5"/>
+      <br/><sub><b>HTML5</b></sub>
+    </td>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/logos/javascript.svg" width="42" height="42" alt="JavaScript"/>
+      <br/><sub><b>JavaScript</b></sub>
+    </td>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/logos/php.svg" width="42" height="42" alt="PHP"/>
+      <br/><sub><b>PHP</b></sub>
+    </td>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/logos/tailwindcss.svg" width="42" height="42" alt="Tailwind"/>
+      <br/><sub><b>Tailwind</b></sub>
+    </td>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/logos/nodejs-icon.svg" width="42" height="42" alt="Node.js"/>
+      <br/><sub><b>Node.js</b></sub>
+    </td>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/simple-icons/express.svg?color=%235B9BD5" width="42" height="42" alt="Express"/>
+      <br/><sub><b>Express</b></sub>
     </td>
   </tr>
   <tr>
-    <td align="right"><b>Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/logos/mongodb-icon.svg" width="42" height="42" alt="MongoDB"/>
+      <br/><sub><b>MongoDB</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td align="right"><b>Creative</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobe-lightroom&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FL_Studio-F28C28?style=for-the-badge&logo=fl-studio&logoColor=white"/>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/logos/figma.svg" width="42" height="42" alt="Figma"/>
+      <br/><sub><b>Figma</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td align="right"><b>Fun</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Valorant-FF4655?style=for-the-badge&logo=valorant&logoColor=white"/>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/logos/adobe-lightroom.svg" width="42" height="42" alt="Lightroom"/>
+      <br/><sub><b>Lightroom</b></sub>
+    </td>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/arcticons/capcut.svg?color=%235B9BD5" width="42" height="42" alt="CapCut"/>
+      <br/><sub><b>CapCut</b></sub>
+    </td>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/arcticons/fl-studio-mobile.svg?color=%235B9BD5" width="42" height="42" alt="FL Studio"/>
+      <br/><sub><b>FL Studio</b></sub>
+    </td>
+    <td align="center" width="104" height="92">
+      <img src="https://api.iconify.design/simple-icons/valorant.svg?color=%23FF4655" width="42" height="42" alt="Valorant"/>
+      <br/><sub><b>Valorant</b></sub>
     </td>
   </tr>
 </table>
