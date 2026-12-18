@@ -2,7 +2,7 @@
  
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:FFF8E7,50:E4F4FC,100:C9EDFD&text=Sophorndarax&fontSize=64&fontColor=5C4B3B&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20Creator%20%E2%80%A2%20Designer&descAlignY=56&descSize=18&descColor=5B9BD5" width="100%"/>
  
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=5B9BD5&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Sophorndarax;Web+Developer+%7C+Creative+Coder;Always+learning%2C+always+building" alt="Typing SVG" />
+
  
 <p>
   <img src="https://img.shields.io/badge/status-building_cool_stuff-5B9BD5?style=flat-square&labelColor=5C4B3B" alt="status"/>
@@ -161,7 +161,7 @@
  
 <br/><br/>
  
-<i>Thanks for stopping by — have a great day!</i>
+<i>...404...</i>
  
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:C9EDFD,50:E4F4FC,100:FFF8E7&section=footer" width="100%"/>
  
