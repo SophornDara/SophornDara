@@ -99,16 +99,7 @@
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
  
-<h2 align="center">GitHub Stats</h2>
- 
-<div align="center">
- 
-<img src="https://github-readme-stats.vercel.app/api?username=SophornDara&show_icons=true&hide_border=true&bg_color=FFF8E7&title_color=5B9BD5&text_color=5C4B3B&icon_color=5B9BD5&border_radius=12" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophornDara&layout=compact&hide_border=true&bg_color=FFF8E7&title_color=5B9BD5&text_color=5C4B3B&border_radius=12" height="170" alt="Top languages"/>
- 
-<img src="https://streak-stats.demolab.com?user=SophornDara&hide_border=true&border_radius=12&background=FFF8E7&ring=5B9BD5&fire=5B9BD5&currStreakNum=5C4B3B&sideNums=5C4B3B&currStreakLabel=5B9BD5&sideLabels=5C4B3B&dates=5C4B3B" height="170" alt="GitHub streak"/>
- 
-</div>
+
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8E7,100:C9EDFD&height=2&width=1000" width="100%"/>
  
