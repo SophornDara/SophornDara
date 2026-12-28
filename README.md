@@ -2,7 +2,7 @@
  
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:FFF8E7,50:E4F4FC,100:C9EDFD&text=Sophorndarax&fontSize=64&fontColor=5C4B3B&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20Creator%20%E2%80%A2%20Designer&descAlignY=56&descSize=18&descColor=5B9BD5" width="100%"/>
  
-
+ 
  
 <p>
   <img src="https://img.shields.io/badge/status-building_cool_stuff-5B9BD5?style=flat-square&labelColor=5C4B3B" alt="status"/>
@@ -117,6 +117,14 @@
 <div align="center">
  
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SophornDara/SophornDara/output/contributions.dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SophornDara/SophornDara/output/contributions.light.svg">
+  <img alt="My contributions over the past 12 months as a 3D calendar, with current and longest streaks" src="https://raw.githubusercontent.com/SophornDara/SophornDara/output/contributions.light.svg" width="100%"/>
+</picture>
+ 
+<br/><br/>
+ 
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SophornDara/SophornDara/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SophornDara/SophornDara/output/github-contribution-grid-snake.svg">
   <img alt="My contribution graph" src="https://raw.githubusercontent.com/SophornDara/SophornDara/output/github-contribution-grid-snake.svg" width="100%"/>
@@ -166,4 +174,5 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:C9EDFD,50:E4F4FC,100:FFF8E7&section=footer" width="100%"/>
  
 </div>
+ 
  
