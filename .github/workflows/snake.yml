@@ -1,9 +1,13 @@
-name: Generate Snake Contribution Graph
+name: Generate 3D Contribution Card and Snake
 
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  # Also run right away whenever this workflow is added or edited
+  push:
+    branches: [main]
+    paths: [".github/workflows/**"]
 
 permissions:
   contents: write
@@ -12,6 +16,21 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      # Keep this step before the snake step, so both can write to dist/
+      - name: Generate 3D contribution card
+        uses: seijikohara/profile-cards-action@18fd610e6811ddc7949899f4564d9815e5d20a23 # v1.17.22
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: ${{ github.repository_owner }}
+          cards: contributions
+          themes: light,dark
+          palette: green # green, blue, purple or orange
+          output-dir: dist
+          commit: false
+
       - name: Generate snake svg
         uses: Platane/snk@v3
         with:
@@ -21,7 +40,7 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
